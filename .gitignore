@@ -1,0 +1,7 @@
+.DS_Store
+*.o
+*.test
+coverage.out
+.idea/
+.vscode/
+cdpgo-profile-*/
